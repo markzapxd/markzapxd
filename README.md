@@ -43,7 +43,7 @@ buum
 
 <div align="center">
 
-**GITHUB: PUBLIC**
+**GITHUB**
 
 <picture>
   <source
@@ -63,7 +63,7 @@ buum
 
 <br>
 
-**GITLAB: PRIVATE**
+**GITLAB**
 
 <picture>
   <source
