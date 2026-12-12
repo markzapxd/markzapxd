@@ -3,10 +3,6 @@
 </div>
 
 <div align="center">
-  <a href="https://github.com/markzapxd">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1200&color=00F5D4&center=true&vCenter=true&width=760&height=56&lines=I%27m+Stronger.;I%27m+Smarter.;I%27m+Better.;I+AM+THE+INFRASTRUCTURE." alt="Animated introduction" />
-  </a>
-
   <img src="https://img.shields.io/badge/FOCUS-Backend%20%26%20Cloud-8957e5?style=for-the-badge" alt="Focus" />
   <img src="https://img.shields.io/badge/PLATFORM-Linux-0dbda2?style=for-the-badge&logo=linux&logoColor=white" alt="Linux" />
 </div>
